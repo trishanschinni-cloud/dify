@@ -152,9 +152,7 @@ Try [Dify Cloud](https://cloud.dify.ai) without managing a server. [Compare plan
   <a href="https://www.linkedin.com/company/langgenius/" title="LinkedIn · LangGenius"><img src="https://custom-icon-badges.demolab.com/badge/%20-0A66C2?logo=linkedin-white&amp;logoColor=fff" alt="LinkedIn" width="40" height="32"></a>
 </p>
 
-## Contributing
 
-Read the [contribution guide](CONTRIBUTING.md) and browse [good first issues](https://github.com/langgenius/dify/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22). To add or update a translation, see the [internationalization guide](web/i18n/README.md).
 
 <a href="https://github.com/langgenius/dify/graphs/contributors">
   <img alt="Dify contributors" src="https://contrib.rocks/image?repo=langgenius/dify" />
